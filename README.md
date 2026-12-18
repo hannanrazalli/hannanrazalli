@@ -31,4 +31,5 @@ The three versions explore the same analytical question using different processi
 **Data processing:** PySpark · Apache Spark · dbt Core  
 **Orchestration:** Apache Airflow  
 **AWS:** S3 · Glue · Athena · Redshift · EC2  
+**Infrastructure as code:** Terraform (foundational AWS configuration; [practice repository](https://github.com/hannanrazalli/terraform-tutorial))  
 **Development & deployment:** Docker · Astro CLI · Git · GitHub Actions
